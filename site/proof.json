@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-28T08:15:00Z",
+ "checkedAt": "2026-11-29T05:45:00Z",
  "inbox": "erased.demo.inbox@gmail.com",
  "rows": [
   {
@@ -89,6 +89,17 @@
    "story": "monday.com's privacy team asked us to prove the request was ours. Erased wrote the answer, and on 26 Nov the team replied that our request was in progress. Two days later its sign-in page no longer finds the address and offers a new sign-up.",
    "check": "Open auth.monday.com/auth/login_monday, enter erased.demo.inbox@gmail.com and press Next.",
    "checkUrl": "https://auth.monday.com/auth/login_monday"
+  },
+  {
+   "company": "Substack",
+   "verdict": "Deleted",
+   "kind": "gone",
+   "at": "2026-11-28T20:52:00Z",
+   "theirWords": "I've deleted your data and account per GDPR.",
+   "source": "Substack Standards & Enforcement, reply to our request ER-GGJBD in the demo inbox",
+   "story": "Substack answered our letter on 22 Nov: before any permanent change, confirm you want the data deleted. Reply Coach named the step, a written yes, and wrote the answer: \"YES. I AGREE.\" We sent it on 26 Nov. Two days later Substack wrote back that it had deleted the data and the account.",
+   "check": "Substack's first reply, asking for the yes, is on the live run under Substack; its confirmation is in the demo inbox.",
+   "checkUrl": "/run#rows"
   }
  ],
  "noAccount": [

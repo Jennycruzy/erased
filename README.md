@@ -17,7 +17,7 @@ and on Android, Apple's on-device model on iPhone, and Gemini in the cloud only 
 when you allow it.
 
 **Measured on a real inbox:** 30 real deletion requests → 27 companies answered → 19 of them asked for one more step
-first → Erased named each step and wrote the answer → **8 accounts are now deleted or gone**, 4 of which you can check
+first → Erased named each step and wrote the answer → **9 accounts are now deleted or gone**, 4 of which you can check
 yourself in ten seconds. 5 more companies hold no account, and 7 were caught still sending marketing after the request.
 
 **What it does that a request sender doesn't:**
@@ -34,7 +34,7 @@ yourself in ten seconds. 5 more companies hold no account, and 7 were caught sti
 |---|---|---|
 | **Technological implementation** | Firebase AI Logic hybrid inference in four apps (extension, website, Android, iPhone) sharing one Coach. Private mail is read `ONLY_ON_DEVICE`; public privacy pages `ONLY_IN_CLOUD` with URL context; a company's reply `PREFER_ON_DEVICE` only if you allow it. App Check enforced, Remote Config, Firestore, Hosting, Test Lab. 247 tests. | [Built on Firebase](#built-on-firebase-every-piece-live) · [Why hybrid](#why-hybrid) · [Accuracy](#accuracy) |
 | **Design** | A complete loop, not a demo: find every account, send the request, read the reply, answer the hoop, count the deadline, write the complaint, prove the end. A 90-second judge page with no install. | [/judge](https://forget-me-hybrid.web.app/judge) · [What you see](#what-you-see) |
-| **Potential impact** | Real requests to real companies from a public inbox: 8 accounts now deleted or gone, 4 checkable by you in ten seconds; 66 real replies scored on real Samsung and Google phones (65/66, 63/66). A directory of 2,189 companies' deletion routes, each quoted from its own privacy page. | [Proof](#proof-gone-in-their-own-words) · [/run](https://forget-me-hybrid.web.app/run) · [/directory](https://forget-me-hybrid.web.app/directory) |
+| **Potential impact** | Real requests to real companies from a public inbox: 9 accounts now deleted or gone, 4 checkable by you in ten seconds; 66 real replies scored on real Samsung and Google phones (65/66, 63/66). A directory of 2,189 companies' deletion routes, each quoted from its own privacy page. | [Proof](#proof-gone-in-their-own-words) · [/run](https://forget-me-hybrid.web.app/run) · [/directory](https://forget-me-hybrid.web.app/directory) |
 | **Quality of the idea** | Hybrid is the point, not a feature: the list of every company you use is the most private thing in your inbox, so it never leaves the device; the public law and privacy pages are where the cloud helps. | [The problem](#the-problem) · [How Erased fixes it](#how-erased-fixes-it) |
 
 ## Proof: gone, in their own words
@@ -53,6 +53,7 @@ yourself in ten seconds.
 | **Grammarly** | ✅ **Deleted** | *"Your account has been deleted."* (Grammarly's own page after we pressed Delete Account, the step its reply asked for, 28 Nov 2026) | [screen recording, 36 s](https://github.com/Jennycruzy/erased/releases/download/v1.0/erased-grammarly-deleted.mp4) |
 | **Airtable** | ✅ **Account gone** | *"Create your profile. Signing up as erased.demo.inbox@gmail.com."* (Airtable's sign-in page after we deleted the account, the step its reply asked for, 28 Nov 2026) | [airtable.com/login](https://airtable.com/login), enter the demo address · [deletion, 20 s](https://github.com/Jennycruzy/erased/releases/download/v1.0/erased-airtable-deleted.mp4) |
 | **monday.com** | ✅ **Account gone** | *"We couldn't find this email."* (monday.com's sign-in page, 28 Nov 2026, two days after its privacy team wrote that our request was in progress) | [auth.monday.com/auth/login_monday](https://auth.monday.com/auth/login_monday), enter the demo address |
+| **Substack** | ✅ **Deleted** | *"I've deleted your data and account per GDPR."* (Substack Standards & Enforcement, 28 Nov 2026, two days after we sent the "YES. I AGREE." that Reply Coach wrote for the step its first reply asked for) | [live run](https://forget-me-hybrid.web.app/run#proof) |
 | **Kaggle, Spotify, SurveyMonkey, Typeform, Zoom** | ✅ **No account held** | Each wrote back that it holds no account for the address. | [live run](https://forget-me-hybrid.web.app/run) |
 
 Zapier, Medium and Skillshare each put a step in front of deletion that only a person could pass: a fresh password
@@ -174,7 +175,7 @@ On 20 Nov 2026 we sent 30 real deletion requests from a public demo inbox. Erase
   286 (83%) give no time to answer, though GDPR and UK GDPR set one month and California 45 days.
   Every promise we did find, and every ID or sign-in-only demand, is quoted on the
   [directory](https://forget-me-hybrid.web.app/directory#promises).
-- **Outcomes:** Zapier, Asana, Skillshare and Grammarly deleted the account, Wix closed it, Medium, Airtable and monday.com no longer recognise it, Canva scheduled the deletion, and 5 companies (Kaggle, Spotify, SurveyMonkey, Typeform, Zoom)
+- **Outcomes:** Zapier, Asana, Skillshare, Grammarly and Substack deleted the account, Wix closed it, Medium, Airtable and monday.com no longer recognise it, Canva scheduled the deletion, and 5 companies (Kaggle, Spotify, SurveyMonkey, Typeform, Zoom)
   said they hold no account for the address. [Proof above](#proof-gone-in-their-own-words).
 - **7 companies kept sending marketing or sign-up nudges after the request**: Codecademy, Grammarly, monday.com,
   Skillshare, Slack, Todoist and Zapier. Erased caught each one, quoted the email, and wrote the "stop now" letter
