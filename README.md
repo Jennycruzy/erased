@@ -7,7 +7,8 @@
 **Try it in 90 s:** [/judge](https://forget-me-hybrid.web.app/judge) ·
 **Live run:** [/run](https://forget-me-hybrid.web.app/run) ·
 **Evidence:** [/evidence](https://forget-me-hybrid.web.app/evidence) ·
-**Downloads:** [Chrome extension](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip),
+**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh) ·
+**Downloads:** [Chrome extension zip](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip),
 [Android APK](https://github.com/Jennycruzy/erased/releases/latest/download/erased-android.apk)
 ([SHA-256](https://github.com/Jennycruzy/erased/releases/latest/download/SHA256SUMS.txt)), iPhone: [build it](#iphone)
 
@@ -61,7 +62,7 @@ Reply Coach named each step, and all three were cleared on 27 Nov.
 ## No Gemini Nano on your laptop? Erased still works
 
 Gemini Nano needs a strong computer, and many judges' laptops don't have it. That is exactly what hybrid inference is
-for. In the extension's **You** tab, switch on **"If this computer has no on-device AI, let Gemini in the cloud read
+for. In the extension's **You** tab ([newest build](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip)), switch on **"If this computer has no on-device AI, let Gemini in the cloud read
 companies' replies to my requests"**. Erased then reads each company's reply with Firebase AI Logic in
 `PREFER_ON_DEVICE` mode: on Gemini Nano when this computer has it, otherwise in the cloud, following Remote Config's
 model order. Every reply says which model read it: *Read by Gemini Nano on this computer* or *Read by Gemini in the
@@ -74,7 +75,7 @@ nothing was read; with it on, Gemini in the cloud read **11 of 12** real company
 ## Use it on your own inbox
 
 Anyone with Gmail can run Erased on their own mail, in Chrome on a computer: install the
-[extension](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip), open Gmail and press
+[extension from the Chrome Web Store](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh), open Gmail and press
 **Scan my inbox**. Nobody types an email address into a website; Erased reads your own Gmail inside your own browser.
 
 | What Erased does for you | Computer with Gemini Nano | Computer without Gemini Nano |
@@ -143,7 +144,7 @@ Luxembourg authorities, erasure "requests account for around 19% of the total nu
 | 2:00 | [/run](https://forget-me-hybrid.web.app/run) | scroll | The 30 real requests: who replied, how fast, every hoop with the company's own words, and the 7 still emailing after the request. |
 | 2:30 | [/evidence](https://forget-me-hybrid.web.app/evidence) | scroll | The measured accuracy on 66 hand-labelled replies, held-out results, and where every read ran. |
 
-**10 more minutes:** install the [extension](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip) on
+**10 more minutes:** install the [extension](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh) on
 your own Gmail, the [Android APK](https://github.com/Jennycruzy/erased/releases/latest/download/erased-android.apk) (tap *Try a real
 reply*), or build the [iPhone app](#iphone). Steps under [Run it](#run-it).
 
@@ -312,7 +313,9 @@ it), and Erased reads it and shows the quickest lawful next step, with a ready r
 
 ## Run it
 
-**Chrome extension, no build:** download [erased-extension.zip](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip)
+**Chrome extension, one click:** [add it from the Chrome Web Store](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh).
+
+**Chrome extension, newest build:** download [erased-extension.zip](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip)
 and unzip it. Open `chrome://extensions`, switch on **Developer mode**, choose **Load unpacked** and pick the
 `erased-extension` folder. Open Gmail, click the Erased icon, press **Get on-device AI ready** once (the first run
 downloads the model, which can take 20 minutes or more), then **Scan my inbox**.
