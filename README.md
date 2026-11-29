@@ -2,6 +2,7 @@
 
 **Make every company you forgot forget you, and prove they did.**
 
+**Demo video (2:50):** [youtu.be/ccclWYaFk2M](https://youtu.be/ccclWYaFk2M) ·
 **Live:** [forget-me-hybrid.web.app](https://forget-me-hybrid.web.app) ·
 **Try it in 90 s:** [/judge](https://forget-me-hybrid.web.app/judge) ·
 **Live run:** [/run](https://forget-me-hybrid.web.app/run) ·
