@@ -63,7 +63,7 @@ Reply Coach named each step, and all three were cleared on 27 Nov.
 ## No Gemini Nano on your laptop? Erased still works
 
 Gemini Nano needs a strong computer, and many judges' laptops don't have it. That is exactly what hybrid inference is
-for. In the extension's **You** tab ([newest build](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip)), switch on **"If this computer has no on-device AI, let Gemini in the cloud read
+for. In the extension's **You** tab ([Chrome Web Store](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh), version 1.1.0), switch on **"If this computer has no on-device AI, let Gemini in the cloud read
 companies' replies to my requests"**. Erased then reads each company's reply with Firebase AI Logic in
 `PREFER_ON_DEVICE` mode: on Gemini Nano when this computer has it, otherwise in the cloud, following Remote Config's
 model order. Every reply says which model read it: *Read by Gemini Nano on this computer* or *Read by Gemini in the
@@ -316,7 +316,7 @@ it), and Erased reads it and shows the quickest lawful next step, with a ready r
 
 **Chrome extension, one click:** [add it from the Chrome Web Store](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh).
 
-**Chrome extension, newest build:** download [erased-extension.zip](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip)
+**Chrome extension, without the Store:** download [erased-extension.zip](https://github.com/Jennycruzy/erased/releases/latest/download/erased-extension.zip)
 and unzip it. Open `chrome://extensions`, switch on **Developer mode**, choose **Load unpacked** and pick the
 `erased-extension` folder. Open Gmail, click the Erased icon, press **Get on-device AI ready** once (the first run
 downloads the model, which can take 20 minutes or more), then **Scan my inbox**.
