@@ -28,6 +28,52 @@ yourself in ten seconds. 5 more companies hold no account, and 7 were caught sti
 - **It proves the end.** "Deleted" counts only when the company says so in its own words, or its own sign-in page no
   longer knows you. [Proof below](#proof-gone-in-their-own-words).
 
+## The problem
+
+Every sign-up leaves a copy of you behind. One real inbox (the maker's, 8,771 emails, counted on the device from
+headers only on 19 Nov 2026) holds account emails from **845 companies**; **365** have not written in three years,
+and **4** were breached *after* the sign-up (Substack, LinkedIn, Crunchyroll, Vimeo). The public
+[Have I Been Pwned](https://haveibeenpwned.com/) catalogue lists **1,052 breaches and 17.9 billion breached
+accounts**.
+
+The law already says you can make them delete it: GDPR and UK GDPR Art 17, California's CCPA, Canada's PIPEDA,
+Nigeria's NDPA s.34. Almost nobody uses it. In 2025, 32 European data protection authorities reviewed how 764
+organisations handle erasure, and found that "the majority of the enquired controllers had not received a single
+request for erasure in the last two years"; where people do ask, it often ends with the regulator: at the Dutch and
+Luxembourg authorities, erasure "requests account for around 19% of the total number of complaints received"
+([EDPB, Feb 2026](https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf), pp. 11 and 24). Three things stop people:
+
+1. **You don't know who has your data.** Nobody remembers 845 sign-ups, and tools that find them for you usually
+   want your whole inbox on their servers.
+2. **The request stalls.** When we sent 30 real requests, **19 of the 27 companies that answered asked for one
+   more step first**: sign in yourself, use our form, click a link, prove it's you, reply YES. Miss it and nothing
+   happens.
+3. **Nobody checks.** **7 of the 30 companies kept sending marketing or sign-up nudges after the request**
+   (Codecademy, Grammarly, monday.com, Skillshare, Slack, Todoist, Zapier). "Deleted" is a promise you can't see.
+
+## How Erased fixes it
+
+| Step | What Erased does | Where it runs |
+|---|---|---|
+| **Find** | Reads welcome, verify, password-reset and receipt emails in Gmail and lists every company you hold an account with, and when you joined. | **Gemini Nano on your computer** (`ONLY_ON_DEVICE`). Your mail never leaves it. |
+| **Flag** | Matches each company against the breach catalogue: red if it was breached after you joined, grey if it has been silent for 3+ years. | On your computer (bundled catalogue). |
+| **Ask** | Writes the legal deletion (or stop-marketing) letter for the law where you live (for GDPR countries in Spanish, French or German where that is your language), to the right privacy team from a public directory of 2,189 companies; Gmail opens it and you press Send. | Directory built once in the **cloud** from public privacy pages (Gemini, URL context); matched on your computer. |
+| **Coach** | Reads each reply, names the one step it asks for, quotes the sentence, and writes your answer, with the legal line that backs you. | **On the device** (Gemini Nano, or Apple's model on iPhone). Rules decide first. |
+| **Prove** | Keeps watching: marketing after the request turns the company red, with a "stop now" letter and a dated complaint pack addressed to the right regulator (ICO, CNIL, the Irish DPC, the Dutch AP, the Garante, the AEPD, the CPPA, Canada's OPC or Nigeria's NDPC), with a link to its complaint page. | On the device. |
+
+## Judges: 3 minutes, no install
+
+| Time | Open | Press | What you should see |
+|---|---|---|---|
+| 0:00 | [/judge](https://forget-me-hybrid.web.app/judge) in desktop Chrome | **Read all 10** | Ten real company replies read in **your** browser. Each row says who read it (**Gemini Nano on this computer**, or Gemini in the cloud if your Chrome has no Nano), what it found and the sentence it points at, the decision, and ✓ against our hand label. On our M1 Mac with Nano: 10 of 10, about 3 s each. |
+| 1:30 | Any row's answer card | **Copy the reply** / **Open it in Gmail** | The reply Erased writes for that company, with the law where it applies. Open *Your details*, pick another country and press **Read it** again: the legal line changes with the law. |
+| 2:00 | [/run](https://forget-me-hybrid.web.app/run) | scroll | The 30 real requests: who replied, how fast, every hoop with the company's own words, and the 7 still emailing after the request. |
+| 2:30 | [/evidence](https://forget-me-hybrid.web.app/evidence) | scroll | The measured accuracy on 66 hand-labelled replies, held-out results, and where every read ran. |
+
+**10 more minutes:** install the [extension](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh) on
+your own Gmail, the [Android APK](https://github.com/Jennycruzy/erased/releases/latest/download/erased-android.apk) (tap *Try a real
+reply*), or build the [iPhone app](#iphone). Steps under [Run it](#run-it).
+
 **Judging criteria: where to look**
 
 | Criterion | The short answer | See it |
@@ -102,52 +148,6 @@ On a phone, the [Android app](https://github.com/Jennycruzy/erased/releases/late
 | **Authentication** | Anonymous sign-in for board counts: no account, nothing about you sent. | [`src/ai/board.ts`](src/ai/board.ts) |
 | **Hosting** | The site, `/judge`, and `directory.json`, which every app downloads whole and matches on the device. | [forget-me-hybrid.web.app](https://forget-me-hybrid.web.app) |
 | **Test Lab** | The Android app's tests, including its App Check and Gemini paths, run on Test Lab devices. | [CI](https://github.com/Jennycruzy/erased/actions) |
-
-## The problem
-
-Every sign-up leaves a copy of you behind. One real inbox (the maker's, 8,771 emails, counted on the device from
-headers only on 19 Nov 2026) holds account emails from **845 companies**; **365** have not written in three years,
-and **4** were breached *after* the sign-up (Substack, LinkedIn, Crunchyroll, Vimeo). The public
-[Have I Been Pwned](https://haveibeenpwned.com/) catalogue lists **1,052 breaches and 17.9 billion breached
-accounts**.
-
-The law already says you can make them delete it: GDPR and UK GDPR Art 17, California's CCPA, Canada's PIPEDA,
-Nigeria's NDPA s.34. Almost nobody uses it. In 2025, 32 European data protection authorities reviewed how 764
-organisations handle erasure, and found that "the majority of the enquired controllers had not received a single
-request for erasure in the last two years"; where people do ask, it often ends with the regulator: at the Dutch and
-Luxembourg authorities, erasure "requests account for around 19% of the total number of complaints received"
-([EDPB, Feb 2026](https://www.edpb.europa.eu/system/files/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf), pp. 11 and 24). Three things stop people:
-
-1. **You don't know who has your data.** Nobody remembers 845 sign-ups, and tools that find them for you usually
-   want your whole inbox on their servers.
-2. **The request stalls.** When we sent 30 real requests, **19 of the 27 companies that answered asked for one
-   more step first**: sign in yourself, use our form, click a link, prove it's you, reply YES. Miss it and nothing
-   happens.
-3. **Nobody checks.** **7 of the 30 companies kept sending marketing or sign-up nudges after the request**
-   (Codecademy, Grammarly, monday.com, Skillshare, Slack, Todoist, Zapier). "Deleted" is a promise you can't see.
-
-## How Erased fixes it
-
-| Step | What Erased does | Where it runs |
-|---|---|---|
-| **Find** | Reads welcome, verify, password-reset and receipt emails in Gmail and lists every company you hold an account with, and when you joined. | **Gemini Nano on your computer** (`ONLY_ON_DEVICE`). Your mail never leaves it. |
-| **Flag** | Matches each company against the breach catalogue: red if it was breached after you joined, grey if it has been silent for 3+ years. | On your computer (bundled catalogue). |
-| **Ask** | Writes the legal deletion (or stop-marketing) letter for the law where you live (for GDPR countries in Spanish, French or German where that is your language), to the right privacy team from a public directory of 2,189 companies; Gmail opens it and you press Send. | Directory built once in the **cloud** from public privacy pages (Gemini, URL context); matched on your computer. |
-| **Coach** | Reads each reply, names the one step it asks for, quotes the sentence, and writes your answer, with the legal line that backs you. | **On the device** (Gemini Nano, or Apple's model on iPhone). Rules decide first. |
-| **Prove** | Keeps watching: marketing after the request turns the company red, with a "stop now" letter and a dated complaint pack addressed to the right regulator (ICO, CNIL, the Irish DPC, the Dutch AP, the Garante, the AEPD, the CPPA, Canada's OPC or Nigeria's NDPC), with a link to its complaint page. | On the device. |
-
-## Judges: 3 minutes, no install
-
-| Time | Open | Press | What you should see |
-|---|---|---|---|
-| 0:00 | [/judge](https://forget-me-hybrid.web.app/judge) in desktop Chrome | **Read all 10** | Ten real company replies read in **your** browser. Each row says who read it (**Gemini Nano on this computer**, or Gemini in the cloud if your Chrome has no Nano), what it found and the sentence it points at, the decision, and ✓ against our hand label. On our M1 Mac with Nano: 10 of 10, about 3 s each. |
-| 1:30 | Any row's answer card | **Copy the reply** / **Open it in Gmail** | The reply Erased writes for that company, with the law where it applies. Open *Your details*, pick another country and press **Read it** again: the legal line changes with the law. |
-| 2:00 | [/run](https://forget-me-hybrid.web.app/run) | scroll | The 30 real requests: who replied, how fast, every hoop with the company's own words, and the 7 still emailing after the request. |
-| 2:30 | [/evidence](https://forget-me-hybrid.web.app/evidence) | scroll | The measured accuracy on 66 hand-labelled replies, held-out results, and where every read ran. |
-
-**10 more minutes:** install the [extension](https://chromewebstore.google.com/detail/erased/egonbfigikkhgkhpplihdmldknhokegh) on
-your own Gmail, the [Android APK](https://github.com/Jennycruzy/erased/releases/latest/download/erased-android.apk) (tap *Try a real
-reply*), or build the [iPhone app](#iphone). Steps under [Run it](#run-it).
 
 ## What you see
 
