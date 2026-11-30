@@ -34,7 +34,9 @@ Every sign-up leaves a copy of you behind. One real inbox (the maker's, 8,771 em
 headers only on 19 Nov 2026) holds account emails from **845 companies**; **365** have not written in three years,
 and **4** were breached *after* the sign-up (Substack, LinkedIn, Crunchyroll, Vimeo). The public
 [Have I Been Pwned](https://haveibeenpwned.com/) catalogue lists **1,052 breaches and 17.9 billion breached
-accounts**.
+accounts**. It isn't one unusual inbox: a NordPass survey of 1,509 of its users (March 2024) found the average person holds
+[**168 passwords for personal accounts**](https://www.globenewswire.com/news-release/2024/05/21/2885556/0/en/People-have-around-170-passwords-on-average-study-shows.HTML),
+and that counts only accounts with a password, not the ones opened with "Sign in with Google".
 
 The law already says you can make them delete it: GDPR and UK GDPR Art 17, California's CCPA, Canada's PIPEDA,
 Nigeria's NDPA s.34. Almost nobody uses it. In 2025, 32 European data protection authorities reviewed how 764
